@@ -1,0 +1,11 @@
+# Netlify Configuration for Single Page Apps (SPA)
+
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# SPA Routing: Redirect all routes to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
