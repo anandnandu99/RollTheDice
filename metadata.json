@@ -1,0 +1,6 @@
+{
+  "name": "6-Dice Roll & Bet",
+  "description": "A 6-dice rolling and number prediction betting game with dynamic multipliers and rolling animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
