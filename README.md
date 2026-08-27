@@ -6,8 +6,8 @@ An interactive 3D 6-dice multiplier betting game built with **React 19**, **Type
 
 ## 🌐 Live Deployment Links
 
-- **Shared Production Link:** [https://ais-pre-dbjzhl63cl4untc7eyamr4-142470475043.asia-east1.run.app](https://ais-pre-dbjzhl63cl4untc7eyamr4-142470475043.asia-east1.run.app)
-- **Development Preview:** [https://ais-dev-dbjzhl63cl4untc7eyamr4-142470475043.asia-east1.run.app](https://ais-dev-dbjzhl63cl4untc7eyamr4-142470475043.asia-east1.run.app)
+- **Shared Production Link:**  https://rollzdice.netlify.app/
+
 
 ---
 
